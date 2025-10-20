@@ -1,0 +1,22 @@
+# FastAPI Backend Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+supabase==2.0.2
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Supabase Configuration
+SUPABASE_URL=
+SUPABASE_KEY=sb_publishable_GnApLDSTQ_tLns7QDIVH_A_HE2H72Z1
+SUPABASE_SECRET_KEY=sb_secret_raU1UwFm6YRANiYvKfEApA_1YMra50o
+
+# Database Configuration
+DATABASE_URL=postgresql://postgres:dEKUKH93KIU398ys@db.oacforzdixvplqsawsqi.supabase.co:5432/postgres
+DATABASE_PASSWORD=dEKUKH93KIU398ys
+
+# App Configuration
+APP_NAME=TigerRizz API
+DEBUG=True
